@@ -1,0 +1,11 @@
+- [Startseite](/)
+- [Über mich](/about)
+- [Forschungsmethodik](/methodology)
+
+- Forschung
+  - [BC001 · Maßanzüge in Tunesien](/research/BC001-Tailor/)
+    - [01 · Marktpotenzial](/research/BC001-Tailor/01-market-potential)
+    - [02 · Anbieterrecherche](/research/BC001-Tailor/02-provider-research)
+    - [03 · Datenqualität](/research/BC001-Tailor/03-data-quality)
+    - [04 · Agentic AI](/research/BC001-Tailor/04-agentic-ai)
+    - [05 · Wirtschaftlichkeit & Governance](/research/BC001-Tailor/05-economics-governance)
